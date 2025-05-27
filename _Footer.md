@@ -5,6 +5,6 @@ The Online Job Portal is a web-based application that connects job seekers (work
 # Project Structure
 
 # Root Directory
-•	index.php: Entry point for the website.
-•	PROJECT_WIKI.md: This documentation file.
+### •index.php: Entry point for the website.
+### •PROJECT_WIKI.md: This documentation file.
 
